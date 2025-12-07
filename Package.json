@@ -1,0 +1,16 @@
+{
+  "name": "cs-colombe-notifications",
+  "version": "1.3.4",
+  "description": "Serveur de notifications CS la Colombe",
+  "main": "send-notification.js",
+  "scripts": {
+    "start": "firebase-messaging-sw.js",
+    "dev": "nodemon send-notification.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
